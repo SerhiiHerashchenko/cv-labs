@@ -1,0 +1,23 @@
+%YAML 1.2
+---
+camera_matrix: !!opencv-matrix
+   rows: 3
+   cols: 3
+   dt: d
+   data: [ 2855.9037629307772, 0., 1740.4240929796463, 0.,
+       2852.9335597515765, 2422.6688153860709, 0., 0., 1. ]
+distortion_coefficients: !!opencv-matrix
+   rows: 1
+   cols: 5
+   dt: d
+   data: [ 0.068625078399476805, -0.16293842706319323,
+       0.0014308971642704592, -0.0029640080748014296,
+       0.099320252353166355 ]
+image_size: !!opencv-matrix
+   rows: 2
+   cols: 1
+   dt: d
+   data: [ 3472., 4624. ]
+reprojection_error: 1.5898576009197631
+used_frames_count: 14
+calibration_date: "2026-12-09 14:44:01"
