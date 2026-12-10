@@ -1,0 +1,2 @@
+IoU between annotators: 0.9005
+Dice between annotators: 0.9476
